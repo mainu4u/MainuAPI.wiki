@@ -1,7 +1,6 @@
-<img src=https://i.imgur.com/Wc9VOaZ.png?1 width=150px/>
-
-MainU
-===================
+<p align="center">
+<img src=https://i.imgur.com/Wc9VOaZ.png?1 width=75px/>
+</p>
 
 El proyecto de MainU está centrado en la cafetería Escuela de Ingeniería de Bilbao (UPV/EHU), donde se pretende mejorar la forma en la que la información llega a sus usuarios y clientes habituales. Ha sido creado por estudiantes del propio centro y se persigue una involucración mayor por parte de toda la comunidad.
 
