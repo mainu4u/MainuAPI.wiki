@@ -10,3 +10,5 @@
   - [**Funciones de acceso público**](https://github.com/Gozaita/MainuAPI/wiki/Funciones-de-acceso-público)
   - [**Funciones de acceso restringido**](https://github.com/Gozaita/MainuAPI/wiki/Funciones-de-acceso-restringido)
   - [**Objetos**](https://github.com/Gozaita/MainuAPI/wiki/Objetos)
+- [**Estructura de la base de datos**](https://github.com/Gozaita/MainuAPI/wiki/Estructura-de-la-base-de-datos)
+- [**Seguridad y validación de datos**](https://github.com/Gozaita/MainuAPI/wiki/Seguridad-y-validación-de-datos)
