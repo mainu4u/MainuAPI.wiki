@@ -6,8 +6,8 @@ Si quieres colaborar de una forma más cercana e involucrarte más en el proyect
 
 ***
 <p align="center">
-<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/GPLv3_Logo.svg/720px-GPLv3_Logo.svg.png width=80px/>
-
-
-<sub>_Recuerda que MainU se ha desarrollado bajo licencia [GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) y que todas sus obras derivadas deberán ser licenciadas de la misma forma. Creemos que es lo mejor para que el proyecto crezca de forma libre y segura._</sub>
+<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Apache_HTTP_server_logo_%282016%29.svg/2000px-Apache_HTTP_server_logo_%282016%29.svg.png width=80px/>
+</p>
+<p align="center">
+<sub>MainU se ha desarrollado bajo licencia <a href="https://www.apache.org/licenses/LICENSE-2.0" >Apache 2.0</a>. Creemos que es lo mejor para que el proyecto crezca de forma libre y segura.</sub>
 </p>
