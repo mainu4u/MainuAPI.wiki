@@ -86,3 +86,14 @@ Si no se encuentra ninguna valoración para este elemento y usuario, en lugar de
   "idToken": {...}
 }
 ```
+
+
+#### /report
+**methods=[POST]**
+
+Espera recibir, en formato JSON, el comentario, sugerencia o error de un usuario, de la siguiente forma:
+```
+{
+  "report": "Me gusta mucho la interfaz"
+}
+```
