@@ -13,7 +13,7 @@ Método similar al anterior, pero para un elemento concreto en lugar de la lista
 #### /valoraciones
 **methods=[GET]**
 
-Devuelve la lista de valoraciones marcadas como no visibles en formato `JSON`, siendo cada objeto del tipo [`Valoración`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#valoración), con un campo adicional indicando el tipo (`type`). El objetivo es realizar la moderación de estas valoraciones.
+Devuelve la lista de valoraciones marcadas como no visibles en formato `JSON`, siendo cada objeto del tipo [`Valoración`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#valoración), con un campo adicional indicando el tipo (`type`). El objetivo es realizar la moderación de estas valoraciones.
 
 #### /update_val/\<type\>/\<id\>
 **methods=[GET] parámetros=[type, id] query=[action]**
@@ -32,7 +32,7 @@ https://api.mainu.eus/update_val/17/otros?actions=visible
 #### /imagenes
 **methods=[GET]**
 
-Devuelve la lista de URLs de imágenes marcadas como no visibles en formato `JSON`, siendo cada objeto del tipo [`Imagen`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#imagen), con un campo adicional indicando el tipo (`type`). El objetivo es realizar la moderación de estas imágenes.
+Devuelve la lista de URLs de imágenes marcadas como no visibles en formato `JSON`, siendo cada objeto del tipo [`Imagen`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#imagen), con un campo adicional indicando el tipo (`type`). El objetivo es realizar la moderación de estas imágenes.
 
 #### /update_img/\<type\>/\<id\>
 **methods=[GET] parámetros=[type, id] query=[action]**
