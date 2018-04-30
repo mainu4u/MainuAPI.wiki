@@ -1,1 +1,1 @@
-[**mainu.eus**](https://www.mainu.eus) | **dev@mainu.eus** | 2018
+[**mainu.eus**](https://mainu.eus) | **dev@mainu.eus** | 2018
