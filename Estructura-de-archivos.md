@@ -23,4 +23,4 @@ La estructura del _workspace_ de la API es la que se muestra a continuación. Ex
 * No incluidos en el respositorio
 ```
 
-> **Nota**: esto solo te interesa si estás probando el código de la propia API (para añadir nuevas funcionalidades o mejorarla). Si lo que quieres es utilizar la API para desarrollar otras aplicaciones, haciendo uso de las funciones que ofrece, no necesitas nada de esto (te interesará más [este apartado](https://github.com/Gozaita/MainuAPI/wiki/Acceso-a-la-API)).
+> **Nota**: esto solo te interesa si estás probando el código de la propia API (para añadir nuevas funcionalidades o mejorarla). Si lo que quieres es utilizar la API para desarrollar otras aplicaciones, haciendo uso de las funciones que ofrece, no necesitas nada de esto (te interesará más [este apartado](https://github.com/mainu4u/MainuAPI/wiki/Acceso-a-la-API)).
