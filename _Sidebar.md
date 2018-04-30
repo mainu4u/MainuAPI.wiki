@@ -10,5 +10,3 @@
   - [**Funciones de acceso público**](https://github.com/mainu4u/MainuAPI/wiki/Funciones-de-acceso-público)
   - [**Funciones de acceso restringido**](https://github.com/mainu4u/MainuAPI/wiki/Funciones-de-acceso-restringido)
   - [**Objetos**](https://github.com/mainu4u/MainuAPI/wiki/Objetos)
-- [**Estructura de la base de datos**](https://github.com/mainu4u/MainuAPI/wiki/Estructura-de-la-base-de-datos)
-- [**Seguridad y validación de datos**](https://github.com/mainu4u/MainuAPI/wiki/Seguridad-y-validación-de-datos)
