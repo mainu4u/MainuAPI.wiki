@@ -1,12 +1,12 @@
 #### /bocadillos
 **methods=[GET]**
 
-Devuelve la lista de bocadillos en formato `JSON`. No necesita ningún parámetro. Cada elemento tiene la estructura de la [versión resumida de un objeto `Bocadillo`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#bocadillo).
+Devuelve la lista de bocadillos en formato `JSON`. No necesita ningún parámetro. Cada elemento tiene la estructura de la [versión resumida de un objeto `Bocadillo`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#bocadillo).
 
 #### /bocadillos/\<id\>
 **methods=[GET] parámetros=[id]**
 
-Devuelve la información asociada a un bocadillo en formato `JSON`. Se le ha de pasar como parámetro el `id` del bocadillo que se quiere solicitar (en caso de no pasarle este parámetro o de pasarle un `id` inexistente, se devolverá un error). La estructura que se devuelve es la correspondiente a un objeto [`Bocadillo`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#bocadillo).
+Devuelve la información asociada a un bocadillo en formato `JSON`. Se le ha de pasar como parámetro el `id` del bocadillo que se quiere solicitar (en caso de no pasarle este parámetro o de pasarle un `id` inexistente, se devolverá un error). La estructura que se devuelve es la correspondiente a un objeto [`Bocadillo`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#bocadillo).
 
 #### /menu
 **methods=[GET]**
@@ -19,27 +19,27 @@ Devuelve el menú del día en formato `JSON`. No necesita ningún parámetro. Co
   "segundos": [...]
 }
 ```
-Por lo general, el postre sólo contendrá un elemento, pero se devuelve igualmente una lista, como en los otros dos casos. Cada elemento dentro de estas listas tiene la estructura de la [versión resumida de un objeto `Plato`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#plato).
+Por lo general, el postre sólo contendrá un elemento, pero se devuelve igualmente una lista, como en los otros dos casos. Cada elemento dentro de estas listas tiene la estructura de la [versión resumida de un objeto `Plato`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#plato).
 
 #### /menu/\<id\>
 **methods=[GET] parámetros=[id]**
 
-Devuelve la información asociada a un plato en formato `JSON`. Se le ha de pasar como parámetro el `id` del plato que se quiere solicitar (en caso de no pasarle este parámetro o de pasarle un `id` inexistente, se devolverá un error). La estructura que se devuelve es la correspondiente a un objeto [`Plato`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#plato).
+Devuelve la información asociada a un plato en formato `JSON`. Se le ha de pasar como parámetro el `id` del plato que se quiere solicitar (en caso de no pasarle este parámetro o de pasarle un `id` inexistente, se devolverá un error). La estructura que se devuelve es la correspondiente a un objeto [`Plato`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#plato).
 
 #### /otros
 **methods=[GET]**
 
-Devuelve la lista de otros productos (bebidas, raciones...) en formato `JSON`. No necesita ningún parámetro. Cada elemento dentro de estas listas tiene la estructura de la [versión resumida de un objeto `Otro`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#otro).
+Devuelve la lista de otros productos (bebidas, raciones...) en formato `JSON`. No necesita ningún parámetro. Cada elemento dentro de estas listas tiene la estructura de la [versión resumida de un objeto `Otro`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#otro).
 
 #### /otros/\<id\>
 **methods=[GET] parámetros=[id]**
 
-Devuelve la información asociada a un producto de la categoría *Otros* en formato `JSON`. Se le ha de pasar como parámetro el `id` del producto que se quiere solicitar (en caso de no pasarle este parámetro o de pasarle un `id` inexistente, se devolverá un error). La estructura que se devuelve es la correspondiente a un objeto [`Otro`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#otro).
+Devuelve la información asociada a un producto de la categoría *Otros* en formato `JSON`. Se le ha de pasar como parámetro el `id` del producto que se quiere solicitar (en caso de no pasarle este parámetro o de pasarle un `id` inexistente, se devolverá un error). La estructura que se devuelve es la correspondiente a un objeto [`Otro`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#otro).
 
 #### /ingredientes
 **methods=[GET]**
 
-Devuelve la lista de todos los ingredientes disponibles en formato `JSON`. No necesita ningún parámetro. Cada elemento dentro de estas listas tiene la estructura de un objeto [`Ingrediente`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#ingrediente).
+Devuelve la lista de todos los ingredientes disponibles en formato `JSON`. No necesita ningún parámetro. Cada elemento dentro de estas listas tiene la estructura de un objeto [`Ingrediente`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#ingrediente).
 
 #### /last_update/\<type\>
 **methods=[GET] parámetros=[type]**
@@ -57,7 +57,7 @@ Método similar al anterior, pero para un elemento concreto en lugar de la lista
 #### /add_valoracion/\<type\>/\<id\>
 **methods=[POST] parámetros=[type, id]**
 
-Recibe, en formato `JSON`, una nueva valoración a añadir en un tipo de elemento indicado por `type`, definido por `id`. El formato en el que se envía la valoración varía del tipo de objeto [`Valoración`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#valoración), ya que no se envía el identificador de usuario de forma directa ni existe todavía un `id` de valoración. Por ello, la forma de enviar una valoración que se desee añadir es la siguiente:
+Recibe, en formato `JSON`, una nueva valoración a añadir en un tipo de elemento indicado por `type`, definido por `id`. El formato en el que se envía la valoración varía del tipo de objeto [`Valoración`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#valoración), ya que no se envía el identificador de usuario de forma directa ni existe todavía un `id` de valoración. Por ello, la forma de enviar una valoración que se desee añadir es la siguiente:
 ```
 {
   "valoración": {
@@ -72,7 +72,7 @@ El `idToken` sirve para garantizar la autenticidad del usuario que está realiza
 #### /valoracion/\<type\>/\<id\>
 **methods=[POST] parámetros=[type, id]**
 
-Devuelve, si existe y en formato `JSON`, una valoración de un tipo de elemento indicado por `type`, definido por `id`, realizada por un usuario concreto. El formato en el que se envía la valoración varía del tipo de objeto [`Valoración`](https://github.com/Gozaita/MainuAPI/wiki/Objetos#valoración), ya que no se envía el identificador de usuario. Por ello, la valoración recibida tiene la siguiente forma:
+Devuelve, si existe y en formato `JSON`, una valoración de un tipo de elemento indicado por `type`, definido por `id`, realizada por un usuario concreto. El formato en el que se envía la valoración varía del tipo de objeto [`Valoración`](https://github.com/mainu4u/MainuAPI/wiki/Objetos#valoración), ya que no se envía el identificador de usuario. Por ello, la valoración recibida tiene la siguiente forma:
 ```
 {
   "id": 1,
