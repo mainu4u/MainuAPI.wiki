@@ -3,8 +3,8 @@ La API se encuentra disponible en [api.mainu.eus](https://api.mainu.eus). Puedes
 ***
 
 
-- [**Funciones de acceso público**](https://github.com/Gozaita/MainuAPI/wiki/Funciones-de-acceso-público)
-- [**Funciones de acceso restringido**](https://github.com/Gozaita/MainuAPI/wiki/Funciones-de-acceso-restringido)
-- [**Objetos**](https://github.com/Gozaita/MainuAPI/wiki/Objetos)
+- [**Funciones de acceso público**](https://github.com/mainu4u/MainuAPI/wiki/Funciones-de-acceso-público)
+- [**Funciones de acceso restringido**](https://github.com/mainu4u/MainuAPI/wiki/Funciones-de-acceso-restringido)
+- [**Objetos**](https://github.com/Gozaita/mainu4u/wiki/Objetos)
 
 ***
