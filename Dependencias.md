@@ -1,5 +1,6 @@
 La API de MainU hace uso de una serie de librerías/módulos de Python 3.x:
 ```
+pip3 install requests
 pip3 install sqlalchemy
 pip3 install mysqlclient
 pip3 install flask
