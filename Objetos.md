@@ -65,7 +65,7 @@ Para algunos objetos se detallan versiones resumidas de los mismos. Estas versio
 
 - `tipo` indica el tipo de plato que es: primero (1), segundo (2) o postre (3).
 
-- `valoraciones` es una lista de las valoraciones enviadas y aprobadas para dicho plato. La estructura de cada elemento se corresponde con la del objeto [`Valoración`](#valoracion). Esta lista puede estar vacía si no hay ninguna valoración para el elemento.
+- `valoraciones` es una lista de las valoraciones enviadas y aprobadas para dicho plato. La estructura de cada elemento se corresponde con la del objeto [`Valoración`](#valoración). Esta lista puede estar vacía si no hay ninguna valoración para el elemento.
 
 ##### Versión resumida
 ```
@@ -100,7 +100,7 @@ Para algunos objetos se detallan versiones resumidas de los mismos. Estas versio
 
 - `puntuacion` es la media de la puntuación obtenida en las valoraciones. Si no hay puntuaciones con las que hacer la media, su valor será `null`.
 
-- `valoraciones` es una lista de las valoraciones enviadas y aprobadas para dicho producto. La estructura de cada elemento se corresponde con la del objeto [`Valoración`](#valoracion). Esta lista puede estar vacía si no hay ninguna valoración para el elemento.
+- `valoraciones` es una lista de las valoraciones enviadas y aprobadas para dicho producto. La estructura de cada elemento se corresponde con la del objeto [`Valoración`](#valoración). Esta lista puede estar vacía si no hay ninguna valoración para el elemento.
 
 ##### Versión resumida
 ```
