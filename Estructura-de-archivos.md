@@ -19,6 +19,7 @@ La estructura del _workspace_ de la API es la que se muestra a continuación. Ex
     |-- 500.html
 |*-- last_updates/
 |*-- log/
+|*-- reports/
 |*-- .trash/
 * No incluidos en el respositorio
 ```
