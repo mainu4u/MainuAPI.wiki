@@ -87,6 +87,18 @@ Si no se encuentra ninguna valoración para este elemento y usuario, en lugar de
 }
 ```
 
+#### /delete_val/\<type\>/\<id\> 
+**methods=[POST] parámetros=[type, id]**
+
+**`EXPERIMENTAL`** `Esta función se encuentra en proceso de desarrollo`
+
+Permite que un usuario elimine su propia valoración. Se le debe pasar como parámetro el tipo (`type`) del elemento al que pertenece la valoración (`bocadillos`, `menu` u `otros`) y el `id` de la valoración. El cliente deberá enviar, en formato `JSON`, el `idToken` del usuario (no se enviará el `id` de usuario en texto plano):
+
+```
+{
+  "idToken": {...}
+}
+```
 
 #### /report
 **methods=[POST]**
